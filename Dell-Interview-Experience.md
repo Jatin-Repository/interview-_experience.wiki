@@ -1,5 +1,5 @@
 # Role: Intern
-## Date:21/03/22
+## Date:21/03/23
 ## Round 1: Technical Round
    * Formal Introduction
    * About role at previous organization.
@@ -11,11 +11,10 @@
    *  Formal Introduction
    *  Why doing master's, although you were working at good place.
    *  How do you differentiate user mode and kernel mode to someone who don't know about os.
-   * Secondary Storage Device(Hard Disk) and RAID {Expected question since in pre placement talk they were telling us about there powerstone product. }
+   * Secondary Storage Device(Hard Disk) and RAID?
    * Coding Questions: Given a number count the number of 1's and 0's in it.
    
-   * Lastly, are you good with the profile.I said, my complete interest is in data science/ml/ai domain, and can you allow me the role after 6 months or 12 months after looking at my performance. He said, you might get chance, but can't guarantee that as it might take 6/12 months or 2/3 years.
-On role of intern you are supposed to work as per business requirements. 
+   * Lastly, are you good with the profile.I said, my complete interest is in data science/ml/ai domain. 
 
 Results: I was not selected as an intern.
 
