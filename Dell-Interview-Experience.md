@@ -6,6 +6,9 @@
    * Challenging task performed in previous organization in any of different projects allocated.
    * Discussion on projects listed in resume asked whether done alone or with teammates, my role and responsibilities in different projects.
   * What roadmap followed while implementing the project.
+  * Create Swap class to swap two variable a,b without using 3rd variable.
+  * OOP's concept like inheritance,constructor, focus is more on why?
+  * What are Semaphore and why it is used?
 
 ## Round 2: Managerial Round
    *  Formal Introduction
